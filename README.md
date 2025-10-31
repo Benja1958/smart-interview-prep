@@ -2,6 +2,8 @@
 
 AI-powered tool that detects interviews from Gmail/Calendar, generates personalized prep materials, and auto-schedules study sessions.
 
+> _Note: This update verifies that local changes sync correctly with the GitHub remote._
+
 ## 🚀 Features
 
 - **Smart Detection**: Automatically scan Gmail and Google Calendar for interview invitations
